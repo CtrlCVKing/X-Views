@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "X 浏览量恢复",
+  "version": "1.0.0",
+  "description": "在 X 帖子的点赞按钮旁显示接口返回的浏览量，悬停可查看准确次数。",
+  "content_scripts": [{
+    "matches": ["https://x.com/*", "https://www.x.com/*"],
+    "js": ["views.js"],
+    "world": "MAIN",
+    "run_at": "document_start"
+  }]
+}
